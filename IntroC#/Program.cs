@@ -43,6 +43,7 @@ class Sale
     /*
      * Metodos en C#
      * Un metodo es una funcion que pertenece a una clase, y que puede ser llamada desde fuera de la clase para realizar una tarea
+     * Los metodos tambien pueden ser privados/publicos/protegidos
      */
 
     public string GetInfo()
